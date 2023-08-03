@@ -1,2 +1,2 @@
 # Discord Clone Design Documents #
-(Feature List)[feature-list]
+[feature-list](Feature List)
