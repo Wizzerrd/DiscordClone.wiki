@@ -67,5 +67,5 @@
 | `id`                     | bigint    | not null, primary key                                                  |
 | `lover_id` or `hater_id` | bigint    | not null, `foreign_key: {to_table: :users}`, `unique: {scope: :target_id}` |
 | `target_id`              | bigint    | not null, `foreign_key: {to_table: :users}`                              |
-* belongs to a `lover` as a `friend`, or belongs to a `hater`
+* belongs to a `lover` as a `friend`, or belongs to a `hater` as a `blocker`
 * belongs to a `target` `user`
