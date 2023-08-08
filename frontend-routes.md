@@ -10,8 +10,8 @@
 
 ### User Lookup Routes ###
 * `/users`
-  * `Search`
-* `/users/:userId
+  * `SearchForm`
+* `/users/:userId`
   * `UserProfile`
 
 ### Profile Routes ###
