@@ -38,7 +38,7 @@
 * `DELETE /api/servers` - delete a server
 * `PUT /api/users:userId/servers/:serverId` - edit a server
 
-### `memberships ###
+### `memberships` ###
 * `POST /api/memberships` - join a server or channel
 * `DELETE /api/memberships` - leave a server or channel
 
