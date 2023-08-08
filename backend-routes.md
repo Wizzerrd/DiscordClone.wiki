@@ -12,8 +12,8 @@
 * `GET /api/users/:userId/memberships ` - get all the memberships to channels and servers a user has
 
 ### ` messages ` ###
-` PATCH /api/messages/:messageId` - update a message
-` DELETE /api/messages/:messageId` - delete a message
+* ` PATCH /api/messages/:messageId` - update a message
+* ` DELETE /api/messages/:messageId` - delete a message
 
 ### ` channels ` ###
 * `GET /api/channels/:channelId/messages ` - get all messages sent in a channel
