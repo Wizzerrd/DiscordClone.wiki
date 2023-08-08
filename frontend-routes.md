@@ -21,17 +21,21 @@
   * `UserForm`
 
 ### Channel Routes ###
-* `/:channelId`
+* `/channels/:channelId`
   * `Channel`
-* `/:channelId/edit`
+* `/channels/:channelId/edit`
   * `ChannelForm`
+* `/channels`
+  * `SearchForm`
 
 ### Server Routes ###
-* `/:serverId`
+* `/servers/:serverId`
   * `Server`
-* `/:serverId/edit`
+* `/servers/:serverId/edit`
   * `ServerForm`
-* `/:serverId/:channelId`
+* `/servers/:serverId/:channelId`
   * `Channel`
-* `/:serverId/:channelId/edit`
+* `/servers/:serverId/:channelId/edit`
   * `ChannelForm`
+* `/servers`
+  * `SearchForm`
