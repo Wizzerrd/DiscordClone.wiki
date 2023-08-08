@@ -1,6 +1,6 @@
 # Frontend Routes #
 
-### Misc Important Routes ###
+### Initial Routes ###
 * `/`
   * `Splash`
 * `/login`
