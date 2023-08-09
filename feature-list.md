@@ -5,7 +5,7 @@ Discord is an app that allows users to send instant messages directly to another
  * Users can sign up, sign in, sign out
  * Users can use a demo account to try the site
  * Most features require user to be signed in
-### 3) Channel CRUD - 3 days ###
+### 3) Channel CRUD - 2 days ###
  * Users create messaging channels and invite other users to those channels.
  * Users can change the name of a channel
 ### 4) Server CRUD - 1 day ###
@@ -15,7 +15,7 @@ Discord is an app that allows users to send instant messages directly to another
 ### 5) Messaging with Websockets- 1 days ###
  * Users can send messages that are stored and displayed through a channel
  * Users can retroactively edit and delete messages
-### 6) User Profiles, Search, Relationships - 1 day ###
+### 6) User Profiles, Search, Relationships - 2 days ###
  * Users can set profile details like profile picture and bio
  * Users can set their profile to be publicly viewable or private. 
  * Users can find other users
