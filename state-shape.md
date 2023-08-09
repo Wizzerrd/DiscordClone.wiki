@@ -2,10 +2,14 @@
 ``` javascript
 {
     entities: {
-        
+
     },
 
     ui: {
+
+    },
+
+    session: {
 
     },
 
