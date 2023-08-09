@@ -8,7 +8,7 @@
 
 ### belongs to `users` ###
 * `GET /api/users/:userId/blocked` - get a list of blocked users
-* `GET/api/users/:userId/friends` - get a list of user's friends
+* `GET /api/users/:userId/friends` - get a list of user's friends
 * `GET /api/users/:userId/channels` - get the channels of a user
 * `GET /api/users/:userId/messages` - get all messages sent by a user
 * `GET /api/users/:userId/channels/messages` - get the messages in a specific channel of a user
