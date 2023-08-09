@@ -25,8 +25,8 @@
 ### ` channels ` ###
 * `GET /api/channels/:channel_id ` - get a channel's information
 * `POST /api/channels ` - create a channel
-* `PATCH /api/channels/:channel_id ` - update a server
-* `DELETE /api/channels/:channel_id ` - delete a server
+* `PATCH /api/channels/:channel_id ` - update a channel
+* `DELETE /api/channels/:channel_id ` - delete a channel
 
 ### ` buckets ` ###
 * ` PATCH /api/buckets/:bucket_id ` - update a bucket
