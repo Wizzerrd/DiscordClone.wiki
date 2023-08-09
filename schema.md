@@ -44,9 +44,10 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | bigint    | not null, primary key |
-| `channel_id` | bigint    | not null, foreign_key                           |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `channel_id`| bigint    | not null, foreign_key |
+| `date` | date | not null, `unique: {scope: :channel_id}` |
+| `created_at`| datetime  | not null                  |
+| `updated_at`| datetime  | not null                  |
 * belongs to a `channel`
 * has many `messages`
 
