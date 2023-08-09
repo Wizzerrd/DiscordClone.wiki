@@ -21,7 +21,7 @@
 
 ### `messages` ###
 * `GET /api/users/:userId/messages` - get all messages sent by a user
-* `GET /api/users/:userId/channels/messages - get the messages in a specific channel of a user
+* `GET /api/users/:userId/channels/messages` - get the messages in a specific channel of a user
 * `POST /api/messages` - send a message
 * `DELETE /api/messages` delete a message
 * `PUT /api/users:userId/messages/:messageId` - edit a message
