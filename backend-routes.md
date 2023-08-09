@@ -17,13 +17,13 @@
 * ` DELETE /api/relationships/:relationship_id ` - remove a friend / unblock a user
 
 ### ` servers ` ###
-* `GET /api/servers/:server_id/ ` - get a server's information
+* `GET /api/servers/:server_id/ ` - get a server's information (if invited)
 * `POST /api/servers ` - create a server
 * `PATCH /api/servers/:server_id ` - update a server
 * `DELETE /api/servers/:server_id ` - delete a server
 
 ### ` channels ` ###
-* `GET /api/channels/:channel_id ` - get a channel's information
+* `GET /api/channels/:channel_id ` - get a channel's information (if invited)
 * `POST /api/channels ` - create a channel
 * `PATCH /api/channels/:channel_id ` - update a channel
 * `DELETE /api/channels/:channel_id ` - delete a channel
