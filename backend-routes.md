@@ -31,7 +31,7 @@
 ### ` buckets ` ###
 * ` PATCH /api/buckets/:bucket_id ` - update a bucket
 * ` DELETE /api/buckets/:bucket_id ` - delete a bucket
-For more on buckets see [schema](schema)
+* For more on buckets see [schema](schema)
 
 ### ` messages ` ###
 * ` POST /api/messages ` - send a message
