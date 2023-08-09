@@ -1,19 +1,37 @@
 # State Shape #
 ``` javascript
 {
-    entities: {
+    state: {
 
-    },
+        entities: {
+    
+        },
+    
+        ui: {
 
-    ui: {
+            modal: [false, 'userSettings', 'serverSettings', 'channelSettings', 'findConversation'],
 
-    },
+            loading: [true/false],
 
-    session: {
+            centerPanel: ['friends', 'channel'],
 
-    },
+            leftPanelChannelList: [true/false],
 
-    errors: {
+            rightPanel: [true/false],
+
+        },
+    
+        session: {
+
+            sessionToken: 'string',
+
+            user: UserObject
+            
+        },
+    
+        errors: {
+    
+        }
 
     }
 }
