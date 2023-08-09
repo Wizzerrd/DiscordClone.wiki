@@ -32,4 +32,6 @@
 * ` PATCH /api/messages/:message_id ` - update a message
 * ` DELETE /api/messages/:message_id ` - delete a message
 
+## HTML ##
+* ` GET / ` - StaticPagesController#FrontendIndex 
 
