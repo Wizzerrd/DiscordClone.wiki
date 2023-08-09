@@ -12,7 +12,7 @@ Discord is an app that allows users to send instant messages directly to another
  * Users can create servers that can contain many channels
  * Users can invite other users to the server 
  * Users can change the name and icon of a server
-### 5) Messaging with Websockets- 1 days ###
+### 5) Messaging with Websockets- 1 day ###
  * Users can send messages that are stored and displayed through a channel
  * Users can retroactively edit and delete messages
 ### 6) User Profiles, Search, Relationships - 2 days ###
