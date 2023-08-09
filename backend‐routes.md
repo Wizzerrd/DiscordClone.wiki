@@ -4,9 +4,15 @@
 * `POST /api/users` - sign up
 * `DELETE /api/users` - delete account
 * `GET /api/users/:userId` - find a user to interact with them
-* `PUT /api/users:userId` - edit a user profile
+* `PUT /api/users/:userId` - edit a user profile
+
+### belongs to `users` ###
 * `GET /api/users/:userId/blocked` - get a list of blocked users
 * `GET/api/users/:userId/friends` - get a list of user's friends
+* `GET /api/users/:userId/channels` - get the channels of a user
+* `GET /api/users/:userId/messages` - get all messages sent by a user
+* `GET /api/users/:userId/channels/messages` - get the messages in a specific channel of a user
+* `GET /api/users/:userId/servers` -get the servers of a user
 
 ### ` session ` ###
 * `GET /api/session` - restore session`
@@ -14,29 +20,26 @@
 * `DELETE /api/session` - log out
 
 ### ` channels ` ###
-* `GET /api/users/:userId/channels` - get the channels of a user
 * `POST /api/channels` - create a channel
 * `DELETE /api/channels` - delete a channel
-* `PUT /api/users:userId/channels/:channelId` - edit a channel
-
-### `messages` ###
-* `GET /api/users/:userId/messages` - get all messages sent by a user
-* `GET /api/users/:userId/channels/messages` - get the messages in a specific channel of a user
-* `POST /api/messages` - send a message
-* `DELETE /api/messages` delete a message
-* `PUT /api/users:userId/messages/:messageId` - edit a message
-
-### `buckets` ###
+* `PUT /api/channels/:channelId` - edit a channel
 * `GET /api/channels/:channelId/buckets` - get the buckets from a channel
 * `GET /api/channels/:channelId/buckets/:bucketId` - get a specific bucket from a channel
-* `PUT /api/channels/:channelId/buckets/:bucketId` - update a bucket
+
+### `messages` ###
+* `POST /api/messages` - send a message
+* `DELETE /api/messages` delete a message
+* `PUT /api/messages/:messageId` - edit a message
+
+### `buckets` ###
+* `POST /api/buckets` - create a bucket
+* `PUT /api/buckets/:bucketId` - update a bucket
 * `DELETE /api/channels/:channelId/buckets` - delete a bucket
 
 ### `servers` ###
-* `GET /api/users/:userId/servers` -get the servers of a user
 * `POST /api/servers` -create a server
 * `DELETE /api/servers` - delete a server
-* `PUT /api/users:userId/servers/:serverId` - edit a server
+* `PUT /api/servers/:serverId` - edit a server
 
 ### `memberships` ###
 * `POST /api/memberships` - join a server or channel
