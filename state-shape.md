@@ -3,7 +3,6 @@
 {
     entities: {
         users: {
-            currentUser: UserObject,
             userObjectId: UserObject
         },
 
