@@ -44,7 +44,6 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | bigint    | not null, primary key |
-| `date`      | date      | not null              |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * belongs to a `channel`
