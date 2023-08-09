@@ -21,8 +21,11 @@ Discord is an app that allows users to send instant messages directly to another
  * Users can find other users
  * Found users can be added as a friend, blocked, or added to a channel or server
 
+### 7) BONUS FEATURE: File Attachments for Messages ###
+ * Users can send images and other attachments with a message
+ * Attached files are limited to a set size of 25MB
 
-### 7) BONUS FEATURE: Live Calling ###
+### 8) BONUS FEATURE: Live Calling ###
  * Users can use messaging channels to create a proxy-channel for live-calling
  * Users can set up dedicated calling channels in servers
-### 8) Production README - 0.5 days ###
+### 9) Production README - 0.5 days ###
