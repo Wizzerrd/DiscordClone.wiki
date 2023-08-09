@@ -4,32 +4,32 @@
 
 ### ` users ` ###
 * ` POST /api/users ` - create a user
-* ` DELETE /api/users/:userId ` - delete a user
-* ` PATCH /api/users/:userID ` - update a user
-* ` GET /api/users/:userId ` - gets a user's information
+* ` DELETE /api/users/:user_id ` - delete a user
+* ` PATCH /api/users/:user_id ` - update a user
+* ` GET /api/users/:user_id ` - gets a user's information
 
 ### ` memberships ` ###
 * ` POST /api/memberships ` - become a member of a server or channel
-* ` DELETE /api/memberships/:membershipId ` - leave a server or channel
+* ` DELETE /api/memberships/:membership_id ` - leave a server or channel
 
 ### ` relationships ` ###
 * ` POST /api/relationships/ ` - add a friend / block a user
-* ` DELETE /api/relationships/:relationshipId ` - remove a friend / unblock a user
+* ` DELETE /api/relationships/:relationship_id ` - remove a friend / unblock a user
 
 ### ` servers ` ###
-* `GET /api/servers/:serverId/ ` - get a server's information
-* `PATCH /api/servers/:serverId ` - update a server
-* `DELETE /api/servers/:serverId ` - delete a server
+* `GET /api/servers/:server_id/ ` - get a server's information
+* `PATCH /api/servers/:server_id ` - update a server
+* `DELETE /api/servers/:server_id ` - delete a server
 
 ### ` channels ` ###
-* `GET /api/channels/:channelId ` - get a channel's information
+* `GET /api/channels/:channel_id ` - get a channel's information
 
 ### ` buckets ` ###
-* ` PATCH /api/buckets/:bucketId ` - update a bucket
-* ` DELETE /api/buckets/:bucketId ` -delete a bucket
+* ` PATCH /api/buckets/:bucket_id ` - update a bucket
+* ` DELETE /api/buckets/:bucket_id ` -delete a bucket
 
 ### ` messages ` ###
-* ` PATCH /api/messages/:messageId ` - update a message
-* ` DELETE /api/messages/:messageId ` - delete a message
+* ` PATCH /api/messages/:message_id ` - update a message
+* ` DELETE /api/messages/:message_id ` - delete a message
 
 
