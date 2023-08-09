@@ -1,4 +1,5 @@
 # Feature List #
+Discord is an app that allows users to send instant messages directly to another user or in a channel with several users. Users can be invited to messaging channels or servers hosting several channels.
 ### 1) Hosting ###
 ### 2) User Auth - 2 days ###
  * Users can sign up, sign in, sign out
