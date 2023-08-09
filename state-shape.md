@@ -19,7 +19,7 @@
 
         servers: {
             serverId: ServerObject
-        }
+        },
 
         channels: {
             channelId: ChannelObject
