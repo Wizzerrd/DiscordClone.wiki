@@ -15,7 +15,7 @@
 * has many `friends` (reference to key `user_id`) `through: :relationships`
 * has many `channels` and `servers` `through: :memberships`
 
-## `memberships` ##
+### `memberships` ###
 | column name                 | data type | details                             |
 |-----------------------------|-----------|-------------------------------------|
 | `id`                        | bigint    | not null, primary key               |
@@ -27,7 +27,7 @@
 * belongs to a `user`
 * belongs to either a `channel` or `server`
 
-## `channels` ##
+### `channels` ###
 | column name  | data type | details                               |
 |--------------|-----------|---------------------------------------|
 | `id`         | bigint    | not null, primary key                 |
@@ -40,7 +40,7 @@
 * has many `buckets`
 * has many `messages` `through: :buckets`
 
-## `buckets` ##
+### `buckets` ###
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | bigint    | not null, primary key |
@@ -50,7 +50,7 @@
 * belongs to a `channel`
 * has many `messages`
 
-## `messages` ##
+### `messages` ###
 | column name | data type | details                                         |
 |-------------|-----------|-------------------------------------------------|
 | `id`        | bigint    | not null, primary key                           |
@@ -62,7 +62,7 @@
 * belongs to an `author`, a reference to a `user_id` key
 * belongs to a `bucket`
 
-## `servers` ##
+### `servers` ###
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | bigint    | not null, primary key |
@@ -72,7 +72,7 @@
 * has many `memberships`
 * has many `channels`
 
-## `relationships` ##
+### `relationships` ###
 | column name              | data type | details                                                                |
 |--------------------------|-----------|------------------------------------------------------------------------|
 | `id`                     | bigint    | not null, primary key                                                  |
