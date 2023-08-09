@@ -15,13 +15,13 @@
 * `POST /api/channels` - create a channel
 * `DELETE /api/channels` - delete a channel
 * `PUT /api/channels/:channelId` - edit a channel
-* `GET /api/channels?user_id=` - get the channels of a specified user
+* `GET /api/channels?user_id=:user_id` - get the channels of a specified user
 
 ### `messages` ###
 * `POST /api/messages` - send a message
 * `DELETE /api/messages` delete a message
 * `PUT /api/messages/:messageId` - edit a message
-* `GET /api/messages?bucket_id=` - get the messages sent in a specified bucket
+* `GET /api/messages?bucket_id=:bucket_id` - get the messages sent in a specified bucket
 
 ### `buckets` ###
 * `POST /api/buckets` - create a bucket
