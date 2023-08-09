@@ -4,7 +4,21 @@
     state: {
 
         entities: {
-    
+
+            users: [UserObject],
+
+            memberships: [MembershipObject],
+
+            relationships: [RelationshipObject],
+
+            servers: [ServerObject],
+
+            channels: [ChannelObject],
+
+            buckets: [BucketObject],
+
+            messages: [MessageObject]
+
         },
     
         ui: {
@@ -25,14 +39,21 @@
 
             sessionToken: 'string',
 
-            user: UserObject
-            
+            user: userId
+
         },
     
         errors: {
-    
+
+            login: ["Login or password is invalid."],
+
+            createUser: ["Username can't be blank"],
+
+            createServer: ["Server name can't be blank"]
+            
         }
 
     }
 }
+
 ```
