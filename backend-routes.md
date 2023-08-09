@@ -33,6 +33,7 @@
 * ` DELETE /api/buckets/:bucket_id ` - delete a bucket
 
 ### ` messages ` ###
+* ` POST /api/messages ` - send a message
 * ` PATCH /api/messages/:message_id ` - update a message
 * ` DELETE /api/messages/:message_id ` - delete a message
 
