@@ -33,5 +33,5 @@
 * ` DELETE /api/messages/:message_id ` - delete a message
 
 ## HTML ##
-* ` GET / ` - StaticPagesController#FrontendIndex 
+* ` GET / ` - ` StaticPagesController#FrontendIndex `
 
