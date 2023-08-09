@@ -13,5 +13,3 @@
   * `Channel`
 * `/channels/:serverId/:channelId`
   * `Channel`
-* `/channels`
-  * `Main`
