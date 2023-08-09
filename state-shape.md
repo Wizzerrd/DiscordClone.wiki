@@ -1,50 +1,56 @@
 # State Shape #
 ``` javascript
+
 {
-    state: {
+    entities: {
 
-        entities: {
-            users: [UserObject],
-
-            memberships: [MembershipObject],
-
-            relationships: [RelationshipObject],
-
-            servers: [ServerObject],
-
-            channels: [ChannelObject],
-
-            buckets: [BucketObject],
-
-            messages: [MessageObject]
+        users: {
+            currentUser: UserObject,
+            userObjectId: UserObject
         },
-    
-        ui: {
-            modal: [false, 'userSettings', 'serverSettings', 'channelSettings', 'findConversation'],
 
-            loading: [true/false],
-
-            centerPanel: ['friends', 'channel'],
-
-            leftPanelChannelList: [true/false],
-
-            rightPanel: [true/false],
+        memberships: {
+            memebershipId: MembershipObject
         },
-    
-        session: {
-            sessionToken: 'string',
 
-            user: userId
+        relationships: {
+            relationshipId: RelationshipObject
         },
-    
-        errors: {
-            login: ["Login or password is invalid."],
 
-            createUser: ["Username can't be blank"],
-
-            createServer: ["Server name can't be blank"]
+        servers: {
+            serverId: ServerObject
         }
 
+        channels: {
+            channelId: ChannelObject
+        },
+
+        buckets: {
+            bucketId: BucketObject
+        },
+
+        messages: {
+            messageId: MessageObject
+        }
+    },
+
+    ui: {
+        modal: [false, 'userSettings', 'serverSettings', 'channelSettings', 'findConversation'],
+        loading: [true/false],
+        centerPanel: ['friends', 'channel'],
+        leftPanelChannelList: [true/false],
+        rightPanel: [true/false],
+    },
+
+    session: {
+        sessionToken: 'string',
+        user: userId
+    },
+
+    errors: {
+        login: ["Login or password is invalid."],
+        createUser: ["Username can't be blank"],
+        createServer: ["Server name can't be blank"]
     }
 }
 
