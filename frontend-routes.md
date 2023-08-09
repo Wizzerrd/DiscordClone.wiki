@@ -10,4 +10,4 @@
 
 ### Channel Routes ###
 * `/channels/:serverId/:channelId`
-  * `Channel`
+  * `Channel` or `FriendsList`
