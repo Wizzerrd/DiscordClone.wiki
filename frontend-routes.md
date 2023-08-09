@@ -9,7 +9,5 @@
   * `UserForm`
 
 ### Channel Routes ###
-* `/channels/:channelId`
-  * `Channel`
 * `/channels/:serverId/:channelId`
   * `Channel`
