@@ -6,13 +6,6 @@
 * `GET /api/users/:userId` - find a user to interact with them
 * `PUT /api/users/:userId` - edit a user profile
 
-### belongs to `users` ###
-* `GET /api/users/:userId/blocked` - get a list of blocked users
-* `GET /api/users/:userId/friends` - get a list of user's friends
-* `GET /api/users/:userId/channels` - get the channels of a user
-* `GET /api/users/:userId/messages` - get all messages sent by a user
-* `GET /api/users/:userId/servers` -get the servers of a user
-
 ### ` session ` ###
 * `GET /api/session` - restore session`
 * `POST /api/session` - log in
@@ -22,8 +15,7 @@
 * `POST /api/channels` - create a channel
 * `DELETE /api/channels` - delete a channel
 * `PUT /api/channels/:channelId` - edit a channel
-* `GET /api/channels/:channelId/buckets` - get the buckets from a channel
-* `GET /api/channels/:channelId/buckets/:bucketId` - get a specific bucket from a channel
+* `GET /api/channels?user_id=` - get the channels of a specified user
 
 ### `messages` ###
 * `POST /api/messages` - send a message
@@ -47,4 +39,7 @@
 ### `relationships` ###
 * `POST /api/relationships` - add a friend/block a user
 * `DELETE /api/relationships` - remove a friend/unblock a user
+
+## HTML ##
+* `GET /` - StaticPagesController#FrontendIndex
 
