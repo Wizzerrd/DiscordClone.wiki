@@ -6,7 +6,7 @@
 * ` POST /api/users ` - create a user
 * ` DELETE /api/users/:userId ` - delete a user
 * ` PATCH /api/users/:userID ` - update a user
-* ` GET /api/users/:userId/ ` - gets a user's information
+* ` GET /api/users/:userId ` - gets a user's information
 
 ### ` messages ` ###
 * ` PATCH /api/messages/:messageId ` - update a message
