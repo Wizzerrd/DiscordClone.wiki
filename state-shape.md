@@ -1,4 +1,3 @@
-# State Shape #
 ``` javascript
 
 {
