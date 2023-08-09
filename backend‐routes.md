@@ -21,6 +21,7 @@
 * `POST /api/messages` - send a message
 * `DELETE /api/messages` delete a message
 * `PUT /api/messages/:messageId` - edit a message
+* `GET /api/messages?bucket_id=` - get the messages sent in a specified bucket
 
 ### `buckets` ###
 * `POST /api/buckets` - create a bucket
