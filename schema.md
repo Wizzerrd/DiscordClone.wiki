@@ -28,13 +28,13 @@
 * belongs to either a `channel` or `server`
 
 ### `channels` ###
-| column name  | data type | details                               |
-|--------------|-----------|---------------------------------------|
-| `id`         | bigint    | not null, primary key                 |
-| `title`      | string    | not null, `unique: {scope: :server_id}` |
-| `server_id`  | bigint    |                                       |
-| `created_at` |      | datetime  | not null                  |
-| `updated_at` |      | datetime  | not null                  |
+| column name  | data type | details                          |
+|--------------|-----------|----------------------------------|
+| `id`         | bigint    | not null, primary key            |
+| `title`      | string    | not null                         |
+| `server_id`  | bigint    |                                  |
+| `created_at` | datetime  | not null                         |
+| `updated_at` | datetime  | not null                         |
 * belongs to a `server` (optional)
 * has many `memberships`
 * has many `buckets`
