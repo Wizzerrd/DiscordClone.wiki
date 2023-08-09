@@ -27,7 +27,7 @@
 ### ` servers ` ###
 * `GET /api/servers/:serverId/channels ` - get all channels in a server
 * `GET /api/servers/:serverId/users ` - get all users in a server
-* `PUT /api/servers/:serverId ` - update a server
+* `PATCH /api/servers/:serverId ` - update a server
 * `DELETE /api/servers/:serverId ` - delete a server
 
 ### ` memberships ` ###
