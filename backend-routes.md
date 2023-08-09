@@ -18,15 +18,19 @@
 
 ### ` servers ` ###
 * `GET /api/servers/:server_id/ ` - get a server's information
+* `POST /api/servers ` - create a server
 * `PATCH /api/servers/:server_id ` - update a server
 * `DELETE /api/servers/:server_id ` - delete a server
 
 ### ` channels ` ###
 * `GET /api/channels/:channel_id ` - get a channel's information
+* `POST /api/channels ` - create a channel
+* `PATCH /api/channels/:channel_id ` - update a server
+* `DELETE /api/channels/:channel_id ` - delete a server
 
 ### ` buckets ` ###
 * ` PATCH /api/buckets/:bucket_id ` - update a bucket
-* ` DELETE /api/buckets/:bucket_id ` -delete a bucket
+* ` DELETE /api/buckets/:bucket_id ` - delete a bucket
 
 ### ` messages ` ###
 * ` PATCH /api/messages/:message_id ` - update a message
