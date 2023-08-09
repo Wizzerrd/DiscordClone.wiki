@@ -48,7 +48,7 @@
 | `date` | date | not null, `unique: {scope: :channel_id}` |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
-* A bucket contains all the messages sent on a certain date in a channel. This allows for messages to be loaded from the database as they're needed. This is as opposed to associating messages directly to a channel and having to load all messages from the database when a channel is accessed. A channel renders the messages from its most recent bucket and when it needs to render more messages it counts back through the dates until it reaches the channel's creation date.
+A bucket contains all the messages sent on a certain date in a channel. This allows for messages to be loaded from the database as they're needed. This is as opposed to associating messages directly to a channel and having to load all messages from the database when a channel is accessed. A channel renders the messages from its most recent bucket and when it needs to render more messages it counts back through the dates until it reaches the channel's creation date.
 * belongs to a `channel`
 * has many `messages`
 
