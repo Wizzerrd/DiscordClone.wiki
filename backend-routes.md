@@ -8,6 +8,11 @@
 * ` PATCH /api/users/:user_id ` - update a user
 * ` GET /api/users/:user_id ` - gets a user's information
 
+### ` session ` ###
+* ` GET /api/session ` - view logged-in user information
+* ` POST /api/session ` - log in a user
+* ` DELETE /api/session ` - log out a user
+
 ### ` memberships ` ###
 * ` POST /api/memberships ` - become a member of a server or channel
 * ` DELETE /api/memberships/:membership_id ` - leave a server or channel
