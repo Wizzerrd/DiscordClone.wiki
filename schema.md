@@ -33,9 +33,11 @@
 | `id`         | bigint    | not null, primary key            |
 | `title`      | string    | not null                         |
 | `server_id`  | bigint    |                                  |
+| `owner_id`   | bigint    |                                  |
 | `created_at` | datetime  | not null                         |
 | `updated_at` | datetime  | not null                         |
 * belongs to a `server` (optional)
+* belongs to an `owner` (reference to key `user_id`)(optional)
 * has many `memberships`
 * has many `buckets`
 * has many `messages` `through: :buckets`
@@ -70,9 +72,11 @@ A bucket contains all the messages sent on a certain date in a channel. This all
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | bigint    | not null, primary key |
+| `owner_id`  | bigint    | not null              |
 | `title`     | string    | not null              |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
+* belongs to an `owner` (reference to key `user_id`)
 * has many `memberships`
 * has many `channels`
 
