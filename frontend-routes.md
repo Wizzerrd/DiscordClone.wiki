@@ -5,7 +5,7 @@
   * `Splash`
 * `/login`
   * `UserForm`
-* `/signup`
+* `/register`
   * `UserForm`
 
 ### Channel Routes ###
