@@ -3,7 +3,7 @@ Discord is an app that allows users to send instant messages directly to another
 
 ### 1) Hosting ###
 
-### 2) User CRUD & Auth ###
+### 2) User Auth ###
  * Users can sign up, sign in, sign out
  * Users can use a demo account to try the site
  * Most features require user to be signed in
