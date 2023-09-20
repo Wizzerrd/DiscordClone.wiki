@@ -39,34 +39,19 @@
 * belongs to a `server` (optional)
 * belongs to an `owner` (reference to key `user_id`)(optional)
 * has many `memberships`
-* has many `buckets`
-* has many `messages` `through: :buckets`
-
-### `buckets` ###
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`        | bigint    | not null, primary key |
-| `channel_id`| bigint    | not null, foreign_key |
-| `date` | date | not null, `unique: {scope: :channel_id}` |
-| `created_at`| datetime  | not null                  |
-| `updated_at`| datetime  | not null                  |
-
-A bucket contains all the messages sent on a certain date in a channel. This allows for messages to be loaded from the database as they're needed. This is as opposed to associating messages directly to a channel and having to load all messages from the database when a channel is accessed. A channel renders the messages from its most recent bucket and when it needs to render more messages it counts back through the dates until it reaches the channel's creation date.
-
-* belongs to a `channel`
-* has many `messages`
+* has many `messages` 
 
 ### `messages` ###
 | column name | data type | details                                         |
 |-------------|-----------|-------------------------------------------------|
 | `id`        | bigint    | not null, primary key                           |
 | `author_id` | bigint    | not null, `foreign_key: {to_table: :users}`       |
-| `bucket_id` | bigint    | not null, foreign_key                           |
+| `channel_id` | bigint    | not null, foreign_key                           |
 | `body`      | text      | not null (will allow null if media can be sent) |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * belongs to an `author`, a reference to a `user_id` key
-* belongs to a `bucket`
+* belongs to a `channel`
 
 ### `servers` ###
 | column name | data type | details               |
@@ -84,10 +69,9 @@ A bucket contains all the messages sent on a certain date in a channel. This all
 | column name              | data type | details                                                                |
 |--------------------------|-----------|------------------------------------------------------------------------|
 | `id`                     | bigint    | not null, primary key                                                  |
-| `relationship_type`      | string    | not null                                                               |
 | `sender_id` | bigint    | not null, `foreign_key: {to_table: :users}`, `unique: {scope: :target_id, :relationship_type}` |
-| `target_id`              | bigint    | not null, `foreign_key: {to_table: :users}`                              |
+| `receiver_id`              | bigint    | not null, `foreign_key: {to_table: :users}`                              |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * belongs to an `sender`, a reference to a `user_id` key
-* belongs to a `target` as a `friend` or as a `blocked_user`
+* belongs to a `receiver`, a reference to a `user_id` key
