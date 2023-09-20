@@ -4,7 +4,6 @@
 
 ### ` users ` ###
 * ` POST /api/users ` - create a user
-* ` DELETE /api/users/:user_id ` - delete a user
 * ` PATCH /api/users/:user_id ` - update a user
 * ` GET /api/users/:user_id ` - gets a user's information
 
