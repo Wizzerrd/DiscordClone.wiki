@@ -9,5 +9,7 @@
   * `UserForm`
 
 ### Channel Routes ###
+* `/channels/@me`
+  * `FriendsList`
 * `/channels/:serverId/:channelId`
-  * `Channel` or `FriendsList`
+  * `Channel`
