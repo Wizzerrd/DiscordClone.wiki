@@ -14,11 +14,11 @@
 
 ### ` memberships ` ###
 * ` POST /api/memberships ` - become a member of a server or channel
-* ` DELETE /api/memberships/:membership_id ` - leave a server or channel
+* ` DELETE /api/memberships?user_id=:user_id&server_id=:server_id ` - leave a server
 
-### ` relationships ` ###
-* ` POST /api/relationships/ ` - add a friend / block a user
-* ` DELETE /api/relationships/:relationship_id ` - remove a friend / unblock a user
+### ` friendships ` ###
+* ` POST /api/friendships/ ` - add a friend
+* ` DELETE /api/friendships?sender_id=:sender_id&receiver_id=:receiver_id ` - remove a friend 
 
 ### ` servers ` ###
 * `GET /api/servers/:server_id/ ` - get a server's information (if invited)
@@ -32,14 +32,8 @@
 * `PATCH /api/channels/:channel_id ` - update a channel
 * `DELETE /api/channels/:channel_id ` - delete a channel
 
-### ` buckets ` ###
-* ` PATCH /api/buckets/:bucket_id ` - update a bucket
-* ` DELETE /api/buckets/:bucket_id ` - delete a bucket
-* For more on buckets see [schema](schema#buckets)
-
 ### ` messages ` ###
 * ` POST /api/messages ` - send a message
-* ` PATCH /api/messages/:message_id ` - update a message
 * ` DELETE /api/messages/:message_id ` - delete a message
 
 ## HTML ##
