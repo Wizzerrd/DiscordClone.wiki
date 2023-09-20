@@ -6,14 +6,6 @@
             userObjectId: UserObject
         },
 
-        memberships: {
-            memebershipId: MembershipObject
-        },
-
-        relationships: {
-            relationshipId: RelationshipObject
-        },
-
         servers: {
             serverId: ServerObject
         },
@@ -22,32 +14,32 @@
             channelId: ChannelObject
         },
 
-        buckets: {
-            bucketId: BucketObject
-        },
-
         messages: {
             messageId: MessageObject
+        },
+
+        friends: {
+            friendId: FriendObject
+        },
+
+        incomingFriends: {
+            incomingFriendId: FriendObject
         }
     },
 
     ui: {
-        modal: [false, 'userSettings', 'serverSettings', 'channelSettings', 'findConversation'],
-        loading: [true/false],
+        modalType: [false, 'userSettings', 'serverSettings', 'channelSettings', 'findConversation'],
+        modalPage: 0,
         centerPanel: ['friends', 'channel'],
+        centerPanelPage: 0,
         leftPanelChannelList: [true/false],
-        rightPanel: [true/false],
+        selectedServer: 0,
+        selectedChannel: 0
     },
 
     session: {
-        sessionToken: 'string',
-        user: userId
-    },
-
-    errors: {
-        login: ["Login or password is invalid."],
-        createUser: ["Username can't be blank"],
-        createServer: ["Server name can't be blank"]
+        errors: ['error string'],
+        user: UserObject
     }
 }
 
