@@ -25,5 +25,3 @@ Discord is an app that allows users to send instant messages directly to another
  * Users can find other users
  * Found users can be added as a friend
  * Friends can be added to servers
-
-### 9) Production README ###
